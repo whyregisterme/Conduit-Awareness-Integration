@@ -1,0 +1,3 @@
+﻿Conduit Awareness Integration
+Requires: SkyrimNet, Conduit.esp
+SKSE/SkyrimNet prompt + dual cast triggers (persistent log + rare narration). No ESP.
